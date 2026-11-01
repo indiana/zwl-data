@@ -1,10 +1,10 @@
 {
-  "version": 20261001,
-  "generatedAt": "2026-10-01T10:39:23Z",
-  "file": "water-20261001.geojson",
-  "sha256": "fb3dca4ae41fb329aadf83ddef85afdf87dbe58c00ab6a2f50898fe7f6947202",
-  "bytes": 3742320,
-  "count": 9487,
+  "version": 20261101,
+  "generatedAt": "2026-11-01T11:22:51Z",
+  "file": "water-20261101.geojson",
+  "sha256": "a20e8119f86942cde81c9a47d0733191ae6f28d1c7651283b5c7e6d401027dd0",
+  "bytes": 3621958,
+  "count": 9187,
   "sources": [
     "OSM"
   ]
